@@ -1,0 +1,34 @@
+# 编译产物
+bin/
+obj/
+lib/
+*.o
+*.a
+*.so
+
+# 日志文件
+*.log
+
+# 测试可执行文件
+test_*
+!test_*.cc
+!test_*.pb.cc
+!test_*.proto
+!test_*.sh
+
+# IDE 和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+*.tmp
+*.temp
+core
+
+# Protobuf 生成的文件（如果不想提交）
+# *.pb.h
+# *.pb.cc
